@@ -1,0 +1,5 @@
+lib/
+out/
+target/
+capturas/
+hs_err_pid*.log
